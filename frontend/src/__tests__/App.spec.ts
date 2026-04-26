@@ -172,4 +172,34 @@ describe('App', () => {
 
     expect(wrapper.text()).not.toContain('Buy groceries')
   })
+
+  it('summarizes the selected category and shows a helpful empty state', async () => {
+    vi.spyOn(globalThis, 'fetch').mockResolvedValue(
+      new Response(
+        JSON.stringify([
+          {
+            id: 'todo-1',
+            title: 'Review roadmap',
+            category: 'work',
+            deadline: '2026-05-01',
+          },
+        ]),
+        { status: 200, headers: { 'Content-Type': 'application/json' } },
+      ),
+    )
+
+    const wrapper = mount(App)
+
+    await flushPromises()
+    await nextTick()
+
+    expect(wrapper.text()).toContain('Work Tasks')
+    expect(wrapper.text()).toContain('1')
+
+    await wrapper.get('button[aria-label="Show private todos"]').trigger('click')
+
+    expect(wrapper.text()).toContain('Private Tasks')
+    expect(wrapper.text()).toContain('All caught up!')
+    expect(wrapper.text()).toContain('No tasks in this category.')
+  })
 })
