@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, ref } from 'vue'
+import { computed, onMounted, ref } from 'vue'
 
 type Category = 'work' | 'private'
 
@@ -15,6 +15,14 @@ const title = ref('')
 const deadline = ref('')
 const todos = ref<Todo[]>([])
 const visibleTodos = computed(() => todos.value.filter((todo) => todo.category === activeCategory.value))
+
+async function loadTodos() {
+  const response = await fetch('/todos')
+
+  todos.value = await response.json()
+}
+
+onMounted(loadTodos)
 
 async function addTodo() {
   const response = await fetch('/todos', {

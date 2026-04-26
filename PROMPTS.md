@@ -35,3 +35,15 @@ Start implement.
 ```
 Introduce e2e following Page Object Model.
 ```
+
+## 8. Bug Report Prompt
+
+```
+Frontend doesn't display existing todo when refreshed.
+```
+
+## 9. Follow-up Bug Report Prompt
+
+```
+I still got error `Failed to deserialize query string: missing field \`category\``.[Image 1] [Image attachment detected. Saved to: /Users/jayakornk/odds/training/ai-for-product-developers/todo-webapp/.opencode/images/ses_2378fee86ffeqRicTBZu2QJ4FT/CleanShot_2569-04-26_at_13.23.02_2x-aa6d6e32.png Your model may not support image input. Delegate to @observer with the file path(s) above so it can read the file with its read tool.]
+```

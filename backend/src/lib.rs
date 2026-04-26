@@ -38,7 +38,7 @@ struct CreateTodoRequest {
 
 #[derive(Deserialize)]
 struct ListTodosQuery {
-    category: Category,
+    category: Option<Category>,
 }
 
 pub fn app() -> Router {
@@ -75,7 +75,12 @@ async fn list_todos(
         .lock()
         .unwrap()
         .iter()
-        .filter(|todo| todo.category == query.category)
+        .filter(|todo| {
+            query
+                .category
+                .as_ref()
+                .is_none_or(|category| todo.category == *category)
+        })
         .cloned()
         .collect();
 
