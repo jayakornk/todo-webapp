@@ -6,8 +6,14 @@
 We are going to create project for Todo web app. Update @AGENTS.md for the following details. Using Rust for backend and Vue js for frontend. Strictly follow TDD, SOLID, DRY and YAGNI. Be aware of code smells during the development. Includes CI/CD.
 ```
 
-## 2. Follow-up Prompt
+## 3. Project Setup Prompt
 
 ```
-You didn't put my exact prompt into @PROMPTS.md . Make sure to do it.
+Start setup the project. Use pnpm for frontend.
+```
+
+## 4. Follow-up Prompt
+
+```
+You didn't put my exact prompt to @PROMPTS.md again. Make adjustment to @AGENTS.md if it help to make sure you won't miss it in the future.
 ```

@@ -21,4 +21,5 @@
 - Automated testing, linting, formatting, and deployment must gate every change.
 
 ### Prompts
-- Put each of my exact prompts into PROMPTS.md file.
+- **CRITICAL — DO NOT SKIP:** Immediately after receiving every user prompt (including follow-ups and corrections), append the exact, unmodified prompt text to `PROMPTS.md` with a new numbered entry before doing anything else.
+- Treat prompt logging as the first step of any response. No exceptions, no summarizations, no omissions.
