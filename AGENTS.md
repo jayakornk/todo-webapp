@@ -7,6 +7,7 @@
 - **Frontend:** Vue.js
 
 ### Development Principles
+- **ATDD:** Define acceptance criteria and acceptance tests collaboratively before implementation; use them to drive development and validate user-facing behavior.
 - **TDD:** Strictly follow Test-Driven Development — red, green, refactor for every feature.
 - **SOLID:** Apply Single Responsibility, Open/Closed, Liskov Substitution, Interface Segregation, and Dependency Inversion principles.
 - **DRY:** Do not repeat logic; extract shared behavior into reusable modules.

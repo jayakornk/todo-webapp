@@ -53,3 +53,39 @@ I still got error `Failed to deserialize query string: missing field \`category\
 ```
 Improve UI and UX. Let's use TailwindCSS as base and you can go wild on the design.
 ```
+
+11.
+
+```
+Add ATDD to @AGENTS.md Called the Read tool with the following input: {"filePath":"/Users/jayakornk/odds/training/ai-for-product-developers/todo-webapp/AGENTS.md"}<path>/Users/jayakornk/odds/training/ai-for-product-developers/todo-webapp/AGENTS.md</path>
+<type>file</type>
+<content>
+1: # AGENTS.md
+2: 
+3: ## Project: Todo Web App
+4: 
+5: ### Tech Stack
+6: - **Backend:** Rust
+7: - **Frontend:** Vue.js
+8: 
+9: ### Development Principles
+10: - **TDD:** Strictly follow Test-Driven Development — red, green, refactor for every feature.
+11: - **SOLID:** Apply Single Responsibility, Open/Closed, Liskov Substitution, Interface Segregation, and Dependency Inversion principles.
+12: - **DRY:** Do not repeat logic; extract shared behavior into reusable modules.
+13: - **YAGNI:** Do not build features or abstractions that are not immediately required.
+14: 
+15: ### Code Quality
+16: - Be aware of code smells (duplication, long functions, large classes, tight coupling, primitive obsession, etc.) during development.
+17: - Refactor proactively when smells are detected.
+18: 
+19: ### CI/CD
+20: - Include continuous integration and continuous deployment pipelines from the start.
+21: - Automated testing, linting, formatting, and deployment must gate every change.
+22: 
+23: ### Prompts
+24: - **CRITICAL — DO NOT SKIP:** Immediately after receiving every user prompt (including follow-ups and corrections), append the exact, unmodified prompt text to `PROMPTS.md` with a new numbered entry before doing anything else.
+25: - Treat prompt logging as the first step of any response. No exceptions, no summarizations, no omissions.
+
+(End of file - total 25 lines)
+</content>
+```
