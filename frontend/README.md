@@ -47,6 +47,22 @@ pnpm build
 pnpm test:unit
 ```
 
+### Run End-to-End Tests with [Playwright](https://playwright.dev/)
+
+Install the Chromium browser once after installing dependencies:
+
+```sh
+pnpm exec playwright install chromium
+```
+
+Then run the Page Object Model e2e suite:
+
+```sh
+pnpm test:e2e
+```
+
+The Playwright config starts the Rust API and Vite dev server automatically.
+
 ### Lint with [ESLint](https://eslint.org/)
 
 ```sh

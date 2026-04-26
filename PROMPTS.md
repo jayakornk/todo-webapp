@@ -3,12 +3,6 @@
 ## 1. Initial Project Setup Prompt
 
 ```
-
-## 7. Repository Inspection Prompt
-
-```
-Inspect the todo-webapp repository structure for implementing a Rust backend + Vue frontend todo app. Return a concise map: package/build files, backend framework/crates if identifiable, frontend framework/test setup, existing tests, and recommended public interfaces/files to edit for a TDD tracer bullet. Do not modify files.
-```
 We are going to create project for Todo web app. Update @AGENTS.md for the following details. Using Rust for backend and Vue js for frontend. Strictly follow TDD, SOLID, DRY and YAGNI. Be aware of code smells during the development. Includes CI/CD.
 ```
 
@@ -150,4 +144,16 @@ After all tests pass, look for [refactor candidates](refactoring.md):
 
 
 Start implement.
+```
+
+## 7. E2E Page Object Model Prompt
+
+```
+<reminder>!IMPORTANT! Recall the workflow rules:
+Understand → choose the best parallelized path based on your capabilities and agents delegation rules → execute → verify.
+If delegating, launch the specialist in the same turn you mention it !END!</reminder>
+
+---
+
+Introduce e2e following Page Object Model.
 ```
